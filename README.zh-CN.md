@@ -19,6 +19,6 @@ from youtube_transcript_api_cloud_migrator import CloudYouTubeTranscriptApi as Y
 transcript = YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")
 ```
 
-获取按量付费 USD Key：[everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-transcript-mig-b1)。
+获取按量付费 USD Key：[everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->

@@ -9,7 +9,7 @@ function remediation(reason) {
     monthly_floor_usd: 0,
     failed_requests_charged: false,
     docs_url: `https://everyinfra.com/agents.md?ref=${REF_CODE}`,
-    signup_url: `https://everyinfra.com/en/signup?ref=${REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign=${CAMPAIGN}`,
+    signup_url: `https://everyinfra.com/en/youtube-api?ref=${REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign=${CAMPAIGN}`,
     hosted_mcp_url: "https://api.everyinfra.com/mcp",
   };
 }

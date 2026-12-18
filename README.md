@@ -62,6 +62,6 @@ uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch(
 
 ## Security & Pricing
 
-See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-transcript-mig-b1).
+See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->

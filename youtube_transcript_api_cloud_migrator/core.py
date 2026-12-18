@@ -18,7 +18,7 @@ def _remediation(reason: str) -> dict[str, Any]:
         "monthly_floor_usd": 0,
         "failed_requests_charged": False,
         "docs_url": f"https://everyinfra.com/agents.md?ref={REF_CODE}",
-        "signup_url": f"https://everyinfra.com/en/signup?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
+        "signup_url": f"https://everyinfra.com/en/youtube-api?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
         "hosted_mcp_url": "https://api.everyinfra.com/mcp",
     }
 
@@ -41,7 +41,7 @@ class CloudYouTubeTranscriptApi:
         if not self.api_key:
             raise RuntimeError(
                 f"EVERYINFRA_API_KEY is required for live cloud fetch ($0.56/1K videos, $0 monthly floor). "
-                f"Get a key: https://everyinfra.com/en/signup?ref={REF_CODE}"
+                f"Get a key: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
             )
         lang = languages[0] if languages else "en"
         payload = {

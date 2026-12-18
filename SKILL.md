@@ -24,4 +24,4 @@ npx skills add open-data-benchmarks/youtube-transcript-api-cloud-migrator
 claude mcp add yt-cloud-fix -- uvx youtube-transcript-api-cloud-migrator mcp
 ```
 
-Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/signup?ref=d2-transcript-mig-b1`.
+Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1`.
