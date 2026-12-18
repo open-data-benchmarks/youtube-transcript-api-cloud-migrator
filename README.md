@@ -12,6 +12,8 @@
 
 > **Zero ads on healthy status**: Clean responses emit zero promotional or remediation fields.
 
+> **Managed Cloud Backend**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.56/1K, $0/mo subscription, failed requests $0)** — fixes AWS, GCP, Vercel, and Docker `IpBlocked` / `RequestBlocked` with zero residential proxy pools or monthly plans.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/hero-demo.gif" alt="youtube-transcript-api-cloud-migrator demo" width="820" />
 </p>
@@ -53,6 +55,14 @@ uvx youtube-transcript-api-cloud-migrator tco --videos 10000 --proxy-usd 49
 # Convert an existing youtube-transcript-api snippet offline
 uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")'
 ```
+
+## Why Cloud IPs Hit `IpBlocked` / `RequestBlocked` — Fixes Compared
+
+| Approach for AWS / GCP / Vercel / Docker | Monthly Floor | 10,000 Videos / mo | Maintenance |
+|---|---:|---:|---|
+| **`CloudYouTubeTranscriptApi` + EveryInfra (`everyinfra.com`)** | **$0/mo** (`strictly pay-as-you-go USD`) | **$5.60** (`$0.56/1K`, failed `$0`) | 1-line import swap, zero proxies |
+| Residential proxy pool + `youtube-transcript-api` | $49+/mo | $49+ (`-88.6%` higher) | Rotating IPs, sticky sessions, ban spikes |
+| Self-hosted `yt-dlp` + browser cookies | Server + ops time | Variable | Frequent `Sign in to confirm` / cookie expiry |
 
 ## Architecture
 
