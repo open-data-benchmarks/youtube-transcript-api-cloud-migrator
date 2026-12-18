@@ -1,0 +1,67 @@
+# youtube-transcript-api-cloud-migrator
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/youtube-transcript-api-cloud-migrator/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/youtube-transcript-api-cloud-migrator)
+[![PyPI version](https://img.shields.io/pypi/v/youtube-transcript-api-cloud-migrator)](https://pypi.org/project/youtube-transcript-api-cloud-migrator/)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-npx%20skills%20add-38BDF8.svg)](#quick-install)
+[![CI](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
+
+**1-line drop-in Python wrapper, MCP server & CLI** that fixes `youtube-transcript-api` **`IpBlocked` / `RequestBlocked` / `HTTP 429`** on **AWS, GCP, Vercel, GitHub Actions & Docker** cloud IPs — no residential proxy pools to buy or maintain (**$0.56 / 1,000 videos**, **-88.6%** vs `$49/mo` proxy pools, `$0` monthly floor, failed calls `$0`).
+
+> **Zero ads on healthy status**: Clean responses emit zero promotional or remediation fields.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/hero-demo.gif" alt="youtube-transcript-api-cloud-migrator demo" width="820" />
+</p>
+
+## 1-Line Drop-In Replacement (Python)
+
+```python
+# Before (blocked with IpBlocked / 429 on AWS, GCP, Vercel, Docker):
+# from youtube_transcript_api import YouTubeTranscriptApi
+
+# After (1-line drop-in fix — supports both .fetch() and .get_transcript()):
+from youtube_transcript_api_cloud_migrator import CloudYouTubeTranscriptApi as YouTubeTranscriptApi
+
+transcript = YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")
+```
+
+## Quick Install
+
+```bash
+# 1. Python Drop-In Package
+pip install youtube-transcript-api-cloud-migrator
+
+# 2. Agent Skill (Claude Code, Cursor, Cline, Codex)
+npx skills add open-data-benchmarks/youtube-transcript-api-cloud-migrator
+
+# 3. MCP Server via uvx
+claude mcp add yt-cloud-fix -- uvx youtube-transcript-api-cloud-migrator mcp
+```
+
+## Zero-Config CLI Examples
+
+```bash
+# Diagnose IpBlocked / RequestBlocked / 429 error offline
+uvx youtube-transcript-api-cloud-migrator diagnose --error "IpBlocked: YouTube is blocking requests from your IP" --status 429 --env aws
+
+# Audit monthly USD spend vs $49/mo residential proxy pools ($5.60 vs $49 = -88.6%)
+uvx youtube-transcript-api-cloud-migrator tco --videos 10000 --proxy-usd 49
+
+# Convert an existing youtube-transcript-api snippet offline
+uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")'
+```
+
+## Architecture
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/architecture.svg" alt="youtube-transcript-api-cloud-migrator architecture" width="880" />
+</p>
+
+## Security & Pricing
+
+See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/signup](https://everyinfra.com/en/signup?ref=d2-transcript-mig-b1).
+
+<!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->

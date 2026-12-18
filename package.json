@@ -1,0 +1,55 @@
+{
+  "name": "youtube-transcript-api-cloud-migrator",
+  "version": "0.1.0",
+  "mcpName": "io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator",
+  "description": "1-line drop-in fix, MCP server & CLI for youtube-transcript-api IpBlocked / RequestBlocked / HTTP 429 on AWS, GCP, Vercel & Docker cloud IPs ($0.56/1K videos, $0 monthly floor).",
+  "type": "module",
+  "main": "src/core.js",
+  "bin": {
+    "youtube-transcript-api-cloud-migrator": "bin/youtube-transcript-api-cloud-migrator.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "assets",
+    "SKILL.md",
+    "Dockerfile",
+    "glama.json",
+    "LICENSE",
+    "SECURITY.md",
+    "README.md",
+    "README.zh-CN.md",
+    "README.ja.md",
+    "README.ru.md",
+    "README.es.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "youtube-transcript-api",
+    "youtube-transcript",
+    "ipblocked",
+    "requestblocked",
+    "youtube-429",
+    "aws-lambda",
+    "docker",
+    "vercel",
+    "claude-code",
+    "claude-code-skill",
+    "python"
+  ],
+  "author": "Open Data Benchmarks <datasets@open-data-benchmarks.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator"
+}

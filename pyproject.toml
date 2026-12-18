@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-transcript-api-cloud-migrator"
+version = "0.1.0"
+description = "1-line drop-in CloudYouTubeTranscriptApi wrapper, MCP server & CLI fixing youtube-transcript-api IpBlocked / 429 errors on AWS, GCP, Vercel & Docker ($0.56/1K videos)."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Open Data Benchmarks", email = "datasets@open-data-benchmarks.org" }]
+keywords = ["youtube-transcript-api", "ipblocked", "youtube-transcript", "mcp", "mcp-server", "claude-code-skill"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+youtube-transcript-api-cloud-migrator = "youtube_transcript_api_cloud_migrator.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator"
+Repository = "https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator"
+
+[tool.setuptools.packages.find]
+include = ["youtube_transcript_api_cloud_migrator*"]
