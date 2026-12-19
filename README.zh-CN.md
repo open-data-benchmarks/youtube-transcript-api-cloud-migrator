@@ -28,6 +28,5 @@ transcript = YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")
 
 - **有字幕视频**：`$0.56 / 1,000 条`（`$0/月` 订阅费，失败请求 `$0`）。
 - **长视频无字幕语音识别（ASR）**：`$2.50 / 1,000 分钟`。
-- **可选 YouTube 预制后处理**：`+$2.00 / 1,000`（短摘要）或 `+$4.00 / 1,000`（分章/结构化字段）。
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->

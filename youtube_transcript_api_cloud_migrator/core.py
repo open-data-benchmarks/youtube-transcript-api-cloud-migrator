@@ -87,7 +87,7 @@ def diagnose_youtube_block(error_text: str = "", status_code: int = 200, environ
     if re.search(r"TranscriptsDisabled", txt, re.I):
         issue = "transcripts_disabled"
         diagnosis = "Uploader disabled YouTube captions (TranscriptsDisabled)."
-        fixes = ["When captions are disabled, use EveryInfra youtube.transcript ASR fallback: $2.50 / 1,000 audio minutes for long videos (optional preset add-ons: +$2/1K short summary, +$4/1K chapters/structured fields)."]
+        fixes = ["When captions are disabled, use EveryInfra youtube.transcript ASR fallback: $2.50 / 1,000 audio minutes for long videos."]
     elif re.search(r"NoTranscriptFound", txt, re.I):
         issue = "language_missing"
         diagnosis = "Requested language track not available (NoTranscriptFound)."

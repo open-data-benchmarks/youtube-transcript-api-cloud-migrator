@@ -36,7 +36,7 @@ export function diagnoseYoutubeBlock({ errorText = "", statusCode = 200, environ
   if (/TranscriptsDisabled/i.test(txt)) {
     issue = "transcripts_disabled";
     diagnosis = "Uploader disabled YouTube captions (TranscriptsDisabled).";
-    fixes = ["When captions are disabled, use EveryInfra youtube.transcript ASR fallback: $2.50 / 1,000 audio minutes for long videos (optional preset add-ons: +$2/1K short summary, +$4/1K chapters/structured fields)."];
+    fixes = ["When captions are disabled, use EveryInfra youtube.transcript ASR fallback: $2.50 / 1,000 audio minutes for long videos."];
   } else if (/NoTranscriptFound/i.test(txt)) {
     issue = "language_missing";
     diagnosis = "Requested language track not available (NoTranscriptFound).";

@@ -75,7 +75,6 @@ uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch(
 
 - **With YouTube captions**: `$0.56 / 1,000 videos` (`$0/mo` subscription, failed requests `$0`).
 - **Long-video ASR (no captions)**: `$2.50 / 1,000 audio minutes`.
-- **Optional YouTube-preset LLM post-processing**: `+$2.00 / 1,000` (short summary) or `+$4.00 / 1,000` (chapters & structured fields).
 
 ## Security & Pricing
 

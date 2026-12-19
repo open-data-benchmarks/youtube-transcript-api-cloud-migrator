@@ -31,4 +31,3 @@ Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://ev
 ## Final Pricing Reference (`youtube.transcript`)
 - Captions: `$0.56 / 1,000 videos` (`$0/mo` floor, failed calls `$0`)
 - Long-video no-caption ASR: `$2.50 / 1,000 audio minutes`
-- Optional YouTube-preset post-processing: `+$2 / 1K` (short summary) · `+$4 / 1K` (chapters/structured fields)
