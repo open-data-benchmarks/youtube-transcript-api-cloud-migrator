@@ -36,3 +36,9 @@ Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://ev
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-transcript-mig-b1","client_name":"youtube-transcript-api-cloud-migrator"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
+
+<!-- g1-44-transcript-guides -->
+## Further Reading
+
+- Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1
+- Supadata Alternative (USD Pay-As-You-Go): https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1

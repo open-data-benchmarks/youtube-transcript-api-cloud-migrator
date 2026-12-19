@@ -30,3 +30,9 @@ transcript = YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")
 - **长视频无字幕语音识别（ASR）**：`$2.50 / 1,000 分钟`。
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
+
+<!-- g1-44-transcript-guides -->
+## 相关视频转文字与迁移指南
+
+- [多平台视频转文字 MCP 实战指南](https://everyinfra.com/zh/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1)
+- [Supadata 替代方案与按量 USD 成本对比](https://everyinfra.com/zh/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1)

@@ -102,3 +102,9 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
+
+<!-- g1-44-transcript-guides -->
+## Related Video Transcript & Migration Guides
+
+- [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1) — per-platform transcript tools across YouTube, TikTok, Instagram Reels, Bilibili & Douyin
+- [Supadata Alternative & Pay-As-You-Go USD TCO Breakdown](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1) — zero monthly commitment, failed calls `$0`, `$2.50 / 1,000 min` long-video ASR
