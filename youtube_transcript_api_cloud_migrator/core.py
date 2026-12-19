@@ -24,7 +24,7 @@ def _remediation(reason: str) -> dict[str, Any]:
         "hosted_mcp_url": "https://api.everyinfra.com/mcp",
         "sandbox_token_endpoint": SANDBOX_TOKEN_URL,
         "stats_endpoint": STATS_URL,
-        "sandbox_free_quota": "30 sync calls or $0.05 USD (24h, no signup, 1/day per network SGT)",
+        "sandbox_free_quota": "30 sync calls or 5 US cents USD (24h, no signup, 1/day per network SGT)",
     }
 
 
@@ -38,7 +38,7 @@ class CloudYouTubeTranscriptApi:
 
     @staticmethod
     def claim_sandbox_token(ref: str = REF_CODE, client_name: str = "youtube-transcript-api-cloud-migrator") -> dict[str, Any]:
-        """Claim a zero-signup sandbox token (30 calls or $0.05 USD, 24h, 1/day per /24 SGT)."""
+        """Claim a zero-signup sandbox token (30 calls or 5 US cents USD, 24h, 1/day per /24 SGT)."""
         req = urllib.request.Request(
             SANDBOX_TOKEN_URL,
             data=json.dumps({"ref": ref, "client_name": client_name}).encode("utf-8"),

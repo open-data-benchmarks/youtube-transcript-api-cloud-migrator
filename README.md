@@ -66,7 +66,7 @@ uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch(
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
-Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `$0.05` USD max, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `5 US cents` of usage, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
 ```bash
 # 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
 SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
