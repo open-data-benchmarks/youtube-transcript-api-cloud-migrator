@@ -6,7 +6,7 @@
 [![CI](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
+**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [`IpBlocked` Guide](./IP_BLOCKED_GUIDE.md) · [USD Billing](./BILLING.md)
 
 **1-line drop-in Python wrapper, MCP server & CLI** that fixes `youtube-transcript-api` **`IpBlocked` / `RequestBlocked` / `HTTP 429`** on **AWS, GCP, Vercel, GitHub Actions & Docker** cloud IPs — no residential proxy pools to buy or maintain (**$0.56 / 1,000 videos**, **-88.6%** vs `$49/mo` proxy pools, `$0` monthly floor, failed calls `$0`).
 
