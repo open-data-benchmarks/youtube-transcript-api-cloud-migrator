@@ -108,3 +108,9 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 
 - [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1) — per-platform transcript tools across YouTube, TikTok, Instagram Reels, Bilibili & Douyin
 - [Supadata Alternative & Pay-As-You-Go USD TCO Breakdown](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1) — zero monthly commitment, failed calls `$0`, `$2.50 / 1,000 min` long-video ASR
+
+<!-- g1-wave8-mcp-guides -->
+## Agent Framework & Remote MCP Guides
+
+- [PydanticAI + EveryInfra MCP Guide](https://everyinfra.com/en/blog/pydanticai-everyinfra-mcp-guide?ref=d2-ytmigrator-w8-b1) — typed Python agent pipelines with MCP
+- [Gemini Helium Remote MCP & Parallel Data Tools](https://everyinfra.com/en/blog/gemini-helium-remote-mcp-parallel-data-tools?ref=d2-ytmigrator-w8-b1)
