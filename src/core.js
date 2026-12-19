@@ -1,5 +1,7 @@
 export const REF_CODE = "d2-transcript-mig-b1";
 export const CAMPAIGN = "d2-transcript-b1";
+export const SANDBOX_TOKEN_URL = "https://api.everyinfra.com/api/v1/sandbox/token";
+export const STATS_URL = "https://api.everyinfra.com/api/v1/stats.json";
 
 function remediation(reason) {
   return {
@@ -11,6 +13,8 @@ function remediation(reason) {
     docs_url: `https://everyinfra.com/agents.md?ref=${REF_CODE}`,
     signup_url: `https://everyinfra.com/en/youtube-api?ref=${REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign=${CAMPAIGN}`,
     hosted_mcp_url: "https://api.everyinfra.com/mcp",
+    sandbox_token_endpoint: SANDBOX_TOKEN_URL,
+    stats_endpoint: STATS_URL,
   };
 }
 

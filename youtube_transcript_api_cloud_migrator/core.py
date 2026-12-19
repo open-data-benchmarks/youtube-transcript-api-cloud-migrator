@@ -8,6 +8,8 @@ from typing import Any
 
 REF_CODE = "d2-transcript-mig-b1"
 CAMPAIGN = "d2-transcript-b1"
+SANDBOX_TOKEN_URL = "https://api.everyinfra.com/api/v1/sandbox/token"
+STATS_URL = "https://api.everyinfra.com/api/v1/stats.json"
 
 
 def _remediation(reason: str) -> dict[str, Any]:
@@ -20,15 +22,31 @@ def _remediation(reason: str) -> dict[str, Any]:
         "docs_url": f"https://everyinfra.com/agents.md?ref={REF_CODE}",
         "signup_url": f"https://everyinfra.com/en/youtube-api?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
         "hosted_mcp_url": "https://api.everyinfra.com/mcp",
+        "sandbox_token_endpoint": SANDBOX_TOKEN_URL,
+        "stats_endpoint": STATS_URL,
+        "sandbox_free_quota": "30 sync calls or $0.05 USD (24h, no signup, 1/day per network SGT)",
     }
 
 
 class CloudYouTubeTranscriptApi:
     """1-line drop-in replacement for youtube_transcript_api on AWS/GCP/Vercel/Docker cloud IPs."""
 
-    def __init__(self, api_key: str | None = None, base_url: str = "https://api.everyinfra.com/api/v1/social"):
+    def __init__(self, api_key: str | None = None, base_url: str = "https://api.everyinfra.com/api/v1/social", auto_sandbox: bool = True):
         self.api_key = api_key or os.environ.get("EVERYINFRA_API_KEY", "")
         self.base_url = base_url
+        self.auto_sandbox = auto_sandbox
+
+    @staticmethod
+    def claim_sandbox_token(ref: str = REF_CODE, client_name: str = "youtube-transcript-api-cloud-migrator") -> dict[str, Any]:
+        """Claim a zero-signup sandbox token (30 calls or $0.05 USD, 24h, 1/day per /24 SGT)."""
+        req = urllib.request.Request(
+            SANDBOX_TOKEN_URL,
+            data=json.dumps({"ref": ref, "client_name": client_name}).encode("utf-8"),
+            headers={"Content-Type": "application/json", "User-Agent": f"{client_name}/0.1.0"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.loads(resp.read().decode("utf-8"))
 
     @staticmethod
     def _normalize_url(video_id_or_url: str) -> str:
@@ -38,10 +56,13 @@ class CloudYouTubeTranscriptApi:
         return f"https://www.youtube.com/watch?v={val}"
 
     def fetch(self, video_id: str, languages: list[str] | tuple[str, ...] = ("en",)) -> list[dict[str, Any]]:
+        if not self.api_key and self.auto_sandbox:
+            sbx = self.claim_sandbox_token()
+            self.api_key = str(sbx.get("token") or "")
         if not self.api_key:
             raise RuntimeError(
-                f"EVERYINFRA_API_KEY is required for live cloud fetch ($0.56/1K videos, $0 monthly floor). "
-                f"Get a key: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
+                f"EVERYINFRA_API_KEY is required (or enable auto_sandbox=True for 30 free zero-signup calls via {SANDBOX_TOKEN_URL}). "
+                f"Docs & pricing: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
             )
         lang = languages[0] if languages else "en"
         payload = {
