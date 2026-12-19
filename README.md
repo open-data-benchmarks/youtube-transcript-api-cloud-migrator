@@ -70,6 +70,13 @@ uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch(
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/architecture.svg" alt="youtube-transcript-api-cloud-migrator architecture" width="880" />
 </p>
 
+
+## YouTube Transcript Pricing Breakdown (`youtube.transcript`)
+
+- **With YouTube captions**: `$0.56 / 1,000 videos` (`$0/mo` subscription, failed requests `$0`).
+- **Long-video ASR (no captions)**: `$2.50 / 1,000 audio minutes`.
+- **Optional YouTube-preset LLM post-processing**: `+$2.00 / 1,000` (short summary) or `+$4.00 / 1,000` (chapters & structured fields).
+
 ## Security & Pricing
 
 See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
