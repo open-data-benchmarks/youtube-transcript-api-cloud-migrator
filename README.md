@@ -92,7 +92,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/docs?ref=d2-transcript-mig-b1](https://everyinfra.com/en/docs?ref=d2-transcript-mig-b1)
 
 ## Architecture
 

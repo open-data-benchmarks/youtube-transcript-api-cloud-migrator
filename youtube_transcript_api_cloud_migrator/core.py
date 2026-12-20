@@ -63,7 +63,7 @@ class CloudYouTubeTranscriptApi:
         if not self.api_key:
             raise RuntimeError(
                 f"Get an API key ($0/mo, failed calls $0): https://everyinfra.com/app?ref={REF_CODE} (or enable auto_sandbox=True for 30 free calls / 5 US cents via {SANDBOX_TOKEN_URL}, no card required). "
-                f"Docs: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
+                f"Docs: https://everyinfra.com/app?ref={REF_CODE}"
             )
         lang = languages[0] if languages else "en"
         payload = {
