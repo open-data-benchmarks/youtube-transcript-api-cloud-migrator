@@ -19,3 +19,9 @@ transcript = api.fetch("dQw4w9WgXcQ")
 For production volume, set `EVERYINFRA_API_KEY` (pay-as-you-go USD, `$0/mo` floor):
 - Pricing & Billing Breakdown: [BILLING.md](./BILLING.md)
 - Live YouTube API Docs: https://everyinfra.com/en/youtube-api?ref=d2-ytmigrator-guide-b1
+
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free Online Tool)
+
+Need a transcript right now without installing anything or registering? Paste any YouTube URL into the free browser extractor:
+- **[Free YouTube Transcript Extractor (No Signup)](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-ytmigrator-ft-b1)** — instant timestamped captions in browser; switch to the API (`$0.56/1K`) or zero-signup sandbox when automating at scale.

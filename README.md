@@ -30,6 +30,12 @@ from youtube_transcript_api_cloud_migrator import CloudYouTubeTranscriptApi as Y
 transcript = YouTubeTranscriptApi().fetch("dQw4w9WgXcQ")
 ```
 
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free Online Tool)
+
+Need a transcript right now without installing anything or registering? Paste any YouTube URL into the free browser extractor:
+- **[Free YouTube Transcript Extractor (No Signup)](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-ytmigrator-ft-b1)** — instant timestamped captions in browser; switch to the API (`$0.56/1K`) or zero-signup sandbox when automating at scale.
+
 ## Quick Install
 
 ```bash

@@ -42,3 +42,6 @@ Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://ev
 
 - Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1
 - Supadata Alternative (USD Pay-As-You-Go): https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1
+
+<!-- free-browser-transcript-tools -->
+- Free Browser YouTube Transcript Tool (No Signup): https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-ytmigrator-ft-b1
