@@ -24,3 +24,9 @@ uvx youtube-transcript-api-cloud-migrator tco --videos 10000 --proxy-usd 49
 API-ключ в USD (`$0/мес`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
+
+<!-- c3-socialjsonbot-ru -->
+## Быстрый тест в Telegram (без кода и регистрации)
+
+Проверяйте данные Xiaohongshu (RedNote), Pinduoduo, YouTube, Douyin и Bilibili прямо в чате или через Inline-режим в Telegram:
+- **[@SocialJsonBot (Telegram)](https://t.me/SocialJsonBot?start=d2-ru-repo-b1)** — мгновенный JSON-ответ прямо в Telegram-чате.
