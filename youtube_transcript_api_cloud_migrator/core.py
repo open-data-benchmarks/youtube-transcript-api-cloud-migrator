@@ -20,7 +20,8 @@ def _remediation(reason: str) -> dict[str, Any]:
         "monthly_floor_usd": 0,
         "failed_requests_charged": False,
         "docs_url": f"https://everyinfra.com/agents.md?ref={REF_CODE}",
-        "signup_url": f"https://everyinfra.com/en/youtube-api?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
+        "api_key_url": f"https://everyinfra.com/app?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
+        "signup_url": f"https://everyinfra.com/app?ref={REF_CODE}&utm_source=mcp&utm_medium=d2&utm_campaign={CAMPAIGN}",
         "hosted_mcp_url": "https://api.everyinfra.com/mcp",
         "sandbox_token_endpoint": SANDBOX_TOKEN_URL,
         "stats_endpoint": STATS_URL,
@@ -61,8 +62,8 @@ class CloudYouTubeTranscriptApi:
             self.api_key = str(sbx.get("token") or "")
         if not self.api_key:
             raise RuntimeError(
-                f"EVERYINFRA_API_KEY is required (or enable auto_sandbox=True for 30 free zero-signup calls via {SANDBOX_TOKEN_URL}). "
-                f"Docs & pricing: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
+                f"Get an API key ($0/mo, failed calls $0): https://everyinfra.com/app?ref={REF_CODE} (or enable auto_sandbox=True for 30 free calls / 5 US cents via {SANDBOX_TOKEN_URL}, no card required). "
+                f"Docs: https://everyinfra.com/en/youtube-api?ref={REF_CODE}"
             )
         lang = languages[0] if languages else "en"
         payload = {

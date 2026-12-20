@@ -45,3 +45,5 @@ Get a pay-as-you-go USD key (`$0` monthly floor, failed calls `$0`): `https://ev
 
 <!-- free-browser-transcript-tools -->
 - Free Browser YouTube Transcript Tool (No Signup): https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-ytmigrator-ft-b1
+
+- **1-Click API Key Dashboard (`/app`)**: https://everyinfra.com/app?ref=d2-ytmigrator-app-b1

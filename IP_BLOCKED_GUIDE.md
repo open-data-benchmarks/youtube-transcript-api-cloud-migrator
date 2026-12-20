@@ -25,3 +25,5 @@ For production volume, set `EVERYINFRA_API_KEY` (pay-as-you-go USD, `$0/mo` floo
 
 Need a transcript right now without installing anything or registering? Paste any YouTube URL into the free browser extractor:
 - **[Free YouTube Transcript Extractor (No Signup)](https://everyinfra.com/en/free-tools/youtube-transcript?ref=d2-ytmigrator-ft-b1)** — instant timestamped captions in browser; switch to the API (`$0.56/1K`) or zero-signup sandbox when automating at scale.
+
+- **1-Click API Key Dashboard (`/app`)**: https://everyinfra.com/app?ref=d2-ytmigrator-app-b1

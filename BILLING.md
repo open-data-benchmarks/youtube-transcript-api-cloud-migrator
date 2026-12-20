@@ -17,3 +17,5 @@
 
 - Live JSON Catalog & Pricing Tiers: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Full YouTube API Docs: https://everyinfra.com/en/youtube-api?ref=d2-ytmigrator-bill-b1
+
+- **1-Click API Key Dashboard (`/app`)**: https://everyinfra.com/app?ref=d2-ytmigrator-app-b1
