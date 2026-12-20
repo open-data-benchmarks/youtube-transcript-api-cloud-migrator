@@ -1,0 +1,16 @@
+{
+  "name": "youtube-transcript-api-cloud-migrator",
+  "version": "0.1.0",
+  "description": "1-line drop-in fix, MCP server & CLI for youtube-transcript-api IpBlocked / RequestBlocked / HTTP 429 on AWS, GCP, Vercel & Docker cloud IPs ($0.56/1K videos, $0 monthly floor).",
+  "mcpServers": {
+    "youtube-transcript-api-cloud-migrator": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/youtube-transcript-api-cloud-migrator.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}
