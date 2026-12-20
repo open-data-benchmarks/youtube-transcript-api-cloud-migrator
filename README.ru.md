@@ -21,7 +21,7 @@ npx skills add open-data-benchmarks/youtube-transcript-api-cloud-migrator
 uvx youtube-transcript-api-cloud-migrator tco --videos 10000 --proxy-usd 49
 ```
 
-API-ключ в USD (`$0/мес`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
+API-ключ в USD (`$0/мес`): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1).
 
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
 

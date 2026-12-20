@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español** · [Agent Skill (`SKILL.md`)](./SKILL.md)
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-ytmig-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-ytmig-es-b1)
+
 > **Reemplazo drop-in en 1 línea para `youtube-transcript-api` contra bloqueos `IpBlocked` / `429` en AWS, GCP, Vercel y Docker ($0.56 / 1,000 vídeos)**
 
 Olvídate de proxies residenciales de `$49/mes`. Compatible con `.fetch()` y `.get_transcript()`: 10,000 transcripciones por `$5.60 USD` (**-88.6%** de ahorro, mínimo `$0/mes`, fallos `$0`).
