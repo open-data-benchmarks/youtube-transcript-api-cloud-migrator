@@ -110,6 +110,10 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
 
+## Related Migration & Benchmark Guides
+
+- [Interactive YouTube & TikTok Transcript Debugger (Hugging Face Space)](https://huggingface.co/spaces/odb-curator/youtube-tiktok-transcript-debugger) — Test video ID parsing, cloud IP-block diagnostics, and copy MCP snippets directly in-browser.
+
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
 
 <!-- g1-44-transcript-guides -->
