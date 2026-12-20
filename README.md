@@ -108,7 +108,7 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 ## Security & Pricing
 
-See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/en/youtube-api?ref=d2-transcript-mig-b1).
+See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1).
 
 ## Related Migration & Benchmark Guides
 
