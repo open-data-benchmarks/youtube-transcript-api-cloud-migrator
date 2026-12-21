@@ -1,6 +1,6 @@
 # Transparent Pay-As-You-Go USD Billing (YouTube Transcripts)
 
-> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0/mo subscription, failed requests $0, no expiring monthly credits).**
+> **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0/mo subscription, per-key caps & transparent pay-as-you-go, no expiring monthly credits).**
 
 | Capability | Endpoint | Live Price (USD) | Free Sandbox Eligible? |
 |---|---|---|---|

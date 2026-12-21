@@ -1,6 +1,6 @@
 # Fixing `youtube-transcript-api` `IpBlocked` & `RequestBlocked` on AWS, GCP, Vercel & Docker
 
-> **Quick Answer**: YouTube blocks datacenter ASNs (`AWS`, `GCP`, `Azure`, `Vercel`, `GitHub Actions`, `DigitalOcean`) with `IpBlocked` / `RequestBlocked` / HTTP `429`. **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.56/1K captions & short-video transcripts, $2.50/1,000 min long-video no-caption ASR, $0/mo subscription, failed requests $0)** — drop-in replacement without managing residential proxies.
+> **Quick Answer**: YouTube blocks datacenter ASNs (`AWS`, `GCP`, `Azure`, `Vercel`, `GitHub Actions`, `DigitalOcean`) with `IpBlocked` / `RequestBlocked` / HTTP `429`. **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.56/1K captions & short-video transcripts, $2.50/1,000 min long-video no-caption ASR, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — drop-in replacement without managing residential proxies.
 
 ## Why Datacenter IPs Fail
 1. `youtube-transcript-api` sends unauthenticated caption requests directly from your container egress IP.

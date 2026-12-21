@@ -36,7 +36,7 @@ export function diagnoseYoutubeBlock({ errorText = "", statusCode = 200, environ
   let fixes = [
     "Confirm whether requests run from a datacenter ASN (AWS EC2/Lambda, GCP Cloud Run, Vercel, GitHub Actions, Docker VPS).",
     "Do NOT burn hours rotating fragile cookies — YouTube blocks cloud ASN ranges directly at the timedtext endpoint.",
-    "Switch to 1-line drop-in CloudYouTubeTranscriptApi ($0.56 / 1,000 videos, $0 monthly floor, failed calls $0).",
+    "Switch to 1-line drop-in CloudYouTubeTranscriptApi ($0.56 / 1,000 videos, $0 monthly floor, per-key caps & transparent pay-as-you-go).",
   ];
   if (/TranscriptsDisabled/i.test(txt)) {
     issue = "transcripts_disabled";

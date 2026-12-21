@@ -9,13 +9,13 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [`IpBlocked` Guide](./IP_BLOCKED_GUIDE.md) · [USD Billing](./BILLING.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, failed calls `$0`)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-ytmigrator-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-ytmigrator-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
-**1-line drop-in Python wrapper, MCP server & CLI** that fixes `youtube-transcript-api` **`IpBlocked` / `RequestBlocked` / `HTTP 429`** on **AWS, GCP, Vercel, GitHub Actions & Docker** cloud IPs — no residential proxy pools to buy or maintain (**$0.56 / 1,000 videos**, **-88.6%** vs `$49/mo` proxy pools, `$0` monthly floor, failed calls `$0`).
+**1-line drop-in Python wrapper, MCP server & CLI** that fixes `youtube-transcript-api` **`IpBlocked` / `RequestBlocked` / `HTTP 429`** on **AWS, GCP, Vercel, GitHub Actions & Docker** cloud IPs — no residential proxy pools to buy or maintain (**$0.56 / 1,000 videos**, **-88.6%** vs `$49/mo` proxy pools, `$0` monthly floor, per-key caps & transparent pay-as-you-go).
 
 > **Zero ads on healthy status**: Clean responses emit zero promotional or remediation fields.
 
-> **Managed Cloud Backend**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.56/1K, $0/mo subscription, failed requests $0)** — fixes AWS, GCP, Vercel, and Docker `IpBlocked` / `RequestBlocked` with zero residential proxy pools or monthly plans.
+> **Managed Cloud Backend**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD ($0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — fixes AWS, GCP, Vercel, and Docker `IpBlocked` / `RequestBlocked` with zero residential proxy pools or monthly plans.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/hero-demo.gif" alt="youtube-transcript-api-cloud-migrator demo" width="820" />
@@ -103,12 +103,12 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 ## YouTube Transcript Pricing Breakdown (`youtube.transcript`)
 
-- **With YouTube captions**: `$0.56 / 1,000 videos` (`$0/mo` subscription, failed requests `$0`).
+- **With YouTube captions**: `$0.56 / 1,000 videos` (`$0/mo` subscription, per-key caps & transparent pay-as-you-go).
 - **Long-video ASR (no captions)**: `$2.50 / 1,000 audio minutes`.
 
 ## Security & Pricing
 
-See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, failed calls `$0`): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1).
+See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1).
 
 ## Related Migration & Benchmark Guides
 
@@ -120,7 +120,7 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 ## Related Video Transcript & Migration Guides
 
 - [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ytmigrator-mcp-b1) — per-platform transcript tools across YouTube, TikTok, Instagram Reels, Bilibili & Douyin
-- [Supadata Alternative & Pay-As-You-Go USD TCO Breakdown](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1) — zero monthly commitment, failed calls `$0`, `$2.50 / 1,000 min` long-video ASR
+- [Supadata Alternative & Pay-As-You-Go USD TCO Breakdown](https://everyinfra.com/en/blog/supadata-alternative?ref=d2-ytmigrator-alt-b1) — zero monthly commitment, per-key caps & transparent pay-as-you-go, `$2.50 / 1,000 min` long-video ASR
 
 <!-- g1-wave8-mcp-guides -->
 ## Agent Framework & Remote MCP Guides

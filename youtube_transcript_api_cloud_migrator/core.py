@@ -62,7 +62,7 @@ class CloudYouTubeTranscriptApi:
             self.api_key = str(sbx.get("token") or "")
         if not self.api_key:
             raise RuntimeError(
-                f"Get an API key ($0/mo, failed calls $0): https://everyinfra.com/app?ref={REF_CODE} (or enable auto_sandbox=True for 30 free calls / 5 US cents via {SANDBOX_TOKEN_URL}, no card required). "
+                f"Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref={REF_CODE} (or enable auto_sandbox=True for 30 free calls / 5 US cents via {SANDBOX_TOKEN_URL}, no card required). "
                 f"Docs: https://everyinfra.com/app?ref={REF_CODE}"
             )
         lang = languages[0] if languages else "en"
@@ -104,7 +104,7 @@ def diagnose_youtube_block(error_text: str = "", status_code: int = 200, environ
     diagnosis = f"YouTube blocked datacenter IP on {environment} (IpBlocked / RequestBlocked / HTTP 429)."
     fixes = [
         "Confirm whether requests run from a datacenter ASN (AWS EC2/Lambda, GCP Cloud Run, Vercel, Docker VPS).",
-        "Switch to 1-line drop-in CloudYouTubeTranscriptApi ($0.56 / 1,000 videos, $0 monthly floor, failed calls $0).",
+        "Switch to 1-line drop-in CloudYouTubeTranscriptApi ($0.56 / 1,000 videos, $0 monthly floor, per-key caps & transparent pay-as-you-go).",
     ]
     if re.search(r"TranscriptsDisabled", txt, re.I):
         issue = "transcripts_disabled"
