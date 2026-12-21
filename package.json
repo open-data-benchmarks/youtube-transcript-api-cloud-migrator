@@ -21,7 +21,8 @@
     "README.zh-CN.md",
     "README.ja.md",
     "README.ru.md",
-    "README.es.md"
+    "README.es.md",
+    "server.json"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs"
