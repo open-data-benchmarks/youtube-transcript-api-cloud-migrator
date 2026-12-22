@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-ytmig-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-ytmig-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 **一行代码解决 Python `youtube-transcript-api` 在 AWS / GCP / Vercel / Docker 云机房 IP 频繁触发 `IpBlocked` / `RequestBlocked` / `429` 封禁** 的 Drop-In 封装、MCP Server & CLI！无需自购 `$49/月` 住宅代理池，按量付费仅 **$0.56 / 千条视频**（1 万条仅 `$5.60`，省 **88.6%**，零月费保底、失败请求 `$0`）。
 
