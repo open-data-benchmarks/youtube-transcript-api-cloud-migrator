@@ -9,7 +9,7 @@
 **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md) · [`IpBlocked` Guide](./IP_BLOCKED_GUIDE.md) · [USD Billing](./BILLING.md)
 
 <!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-ytmigrator-app-b1)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
+> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-ytmigrator-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
 
 **1-line drop-in Python wrapper, MCP server & CLI** that fixes `youtube-transcript-api` **`IpBlocked` / `RequestBlocked` / `HTTP 429`** on **AWS, GCP, Vercel, GitHub Actions & Docker** cloud IPs — no residential proxy pools to buy or maintain (**$0.56 / 1,000 videos**, **-88.6%** vs `$49/mo` proxy pools, `$0` monthly floor, per-key caps & transparent pay-as-you-go).
 
@@ -92,7 +92,7 @@ curl -sS -X POST https://api.everyinfra.com/api/v1/social \
 curl -sS https://api.everyinfra.com/api/v1/stats.json
 ```
 
-- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-transcript-mig-b1](https://everyinfra.com/app?ref=d2-transcript-mig-b1)
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/app?ref=d2-transcript-mig-b1&ui_locales=en](https://everyinfra.com/app?ref=d2-transcript-mig-b1&ui_locales=en)
 
 ## Architecture
 
@@ -108,7 +108,7 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 
 ## Security & Pricing
 
-See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1).
+See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly floor, per-key caps & transparent pay-as-you-go): [everyinfra.com/en/youtube-api](https://everyinfra.com/app?ref=d2-transcript-mig-b1&ui_locales=en).
 
 ## Related Migration & Benchmark Guides
 
@@ -117,7 +117,7 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2)):
+Verified against EveryInfra's live catalog (**145 platforms · 1,274 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2&ui_locales=en)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-ytmig-g1-b2)
 - [ChatGPT & Gemini Web Answer API Pricing Comparison (2026)](https://everyinfra.com/en/blog/chatgpt-gemini-web-answer-api-pricing-comparison?ref=d2-ytmig-g1-b2)
