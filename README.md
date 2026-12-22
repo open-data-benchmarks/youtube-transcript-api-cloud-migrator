@@ -114,6 +114,15 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 
 - [Interactive YouTube & TikTok Transcript Debugger (Hugging Face Space)](https://huggingface.co/spaces/odb-curator/youtube-tiktok-transcript-debugger) — Test video ID parsing, cloud IP-block diagnostics, and copy MCP snippets directly in-browser.
 
+<!-- d2-g1-benchmarks-2026-12-23:start -->
+## Live Production Benchmarks & Guides (2026)
+
+Verified against EveryInfra's live catalog (**145 platforms · 1,269 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2)):
+
+- [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-ytmig-g1-b2)
+- [ChatGPT & Gemini Web Answer API Pricing Comparison (2026)](https://everyinfra.com/en/blog/chatgpt-gemini-web-answer-api-pricing-comparison?ref=d2-ytmig-g1-b2)
+<!-- d2-g1-benchmarks-2026-12-23:end -->
+
 <!-- mcp-name: io.github.open-data-benchmarks/youtube-transcript-api-cloud-migrator -->
 
 <!-- g1-44-transcript-guides -->
