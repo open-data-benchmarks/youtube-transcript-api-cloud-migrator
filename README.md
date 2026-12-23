@@ -117,7 +117,7 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**145 platforms · 1,274 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2&ui_locales=en)):
+Verified against EveryInfra's live catalog (**156 platforms / 1,595 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2&ui_locales=en)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-ytmig-g1-b2)
 - [ChatGPT & Gemini Web Answer API Pricing Comparison (2026)](https://everyinfra.com/en/blog/chatgpt-gemini-web-answer-api-pricing-comparison?ref=d2-ytmig-g1-b2)
