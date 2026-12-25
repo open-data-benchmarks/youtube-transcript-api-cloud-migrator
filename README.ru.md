@@ -10,7 +10,7 @@
 
 > **Drop-in замена в 1 строку для Python `youtube-transcript-api` против блокировок `IpBlocked` / `429` на серверах AWS, GCP, Vercel и Docker ($0.56 / 1,000 видео)**
 
-Больше не нужно покупать и ротировать резидентные прокси за `$49/мес`. Поддерживает `.fetch()` и `.get_transcript()`, стоит `$5.60 USD` за 10 000 видео (**-88.6%** экономии, `$0/мес` минимум, ошибки `$0`).
+Больше не нужно покупать и ротировать резидентные прокси за `$49/мес`. Поддерживает `.fetch()` и `.get_transcript()`, стоит `$5.60 USD` за 10 000 видео (**-88.6%** экономии, `$0/мес` минимум, неудачные синхронные вызовы не тарифицируются).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/main/assets/hero-demo.gif" alt="youtube-transcript-api-cloud-migrator demo" width="820" />

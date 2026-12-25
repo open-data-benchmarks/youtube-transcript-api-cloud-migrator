@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-ytmig-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
+> **1クリックでAPIキー取得（月額`$0`・同期失敗時は非課金・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-ytmig-ja-b1&ui_locales=en)** · 登録不要の無料サンドボックス（30回 / pay-as-you-go USD、`POST /api/v1/sandbox/token`）
 
 > **AWS・GCP・Vercel・Docker で頻発する `youtube-transcript-api` の `IpBlocked` / `429` 制限を 1 行で解消する Drop-In ラッパー・MCP・CLI（$0.56 / 1,000 本）**
 
