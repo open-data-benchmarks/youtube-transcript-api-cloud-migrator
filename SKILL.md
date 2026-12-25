@@ -33,7 +33,7 @@ Get a pay-as-you-go USD key (`$0` monthly floor, per-key caps & transparent pay-
 - Long-video no-caption ASR: `$2.50 / 1,000 audio minutes`
 
 ## Zero-Signup Live Sandbox
-- Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-transcript-mig-b1","client_name":"youtube-transcript-api-cloud-migrator"}`
+- Claim `ei_sbx_*` token (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-transcript-mig-b1","client_name":"youtube-transcript-api-cloud-migrator"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
 

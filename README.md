@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/youtube-transcript-api-cloud-migrator)](https://pypi.org/project/youtube-transcript-api-cloud-migrator/) [![CI](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `youtube-transcript-api IpBlocked / RequestBlocked / AWS-GCP 429` → **1-line Python drop-in or direct structured transcript JSON (`$0.56/1K`, `156` platforms / `1,595` endpoints + `17` AI search tools)**.
+**Pain → Fix:** `youtube-transcript-api IpBlocked / RequestBlocked / AWS-GCP 429` → **1-line Python drop-in or direct structured transcript JSON (`$0.56/1K`, `176` platforms / `1,785` capabilities + `17` AI search tools)**.
 
 ```bash
 uvx youtube-transcript-api-cloud-migrator diagnose --error IpBlocked
@@ -11,7 +11,7 @@ export EVERYINFRA_API_KEY="ei_live_paste_key_from_app"
 curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"youtube","action":"transcript","params":{"url":"https://www.youtube.com/watch?v=dQw4w9WgXcQ"}}'
 ```
 
-> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-ytmig-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-ytmigrator-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, `422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
+> **Run line 3 in 30s (2 ways):** **[No-Signup Key from $10 (`/en/prepaid`) →](https://everyinfra.com/en/prepaid?ref=d2-pf-ytmig-b1)** (instant key after payment, no account needed; agents read [`auth.md`](https://everyinfra.com/auth.md)) · or **[Sign-In Console (`/app`) →](https://everyinfra.com/app?ref=d2-ytmigrator-app-b2&ui_locales=en)** (`$0/mo` USD pay-as-you-go from `$0.56/1K`, Failed sync calls aren't charged). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/youtube-transcript-api-cloud-migrator/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/youtube-transcript-api-cloud-migrator)
 
 <p align="center">
@@ -72,7 +72,7 @@ uvx youtube-transcript-api-cloud-migrator migrate 'YouTubeTranscriptApi().fetch(
 
 ## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
 
-Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `5 US cents` of usage, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
 ```bash
 # 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
 SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
@@ -114,7 +114,7 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**156 platforms / 1,595 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2&ui_locales=en)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,785 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/app?ref=d2-ytmig-g1-b2&ui_locales=en)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-ytmig-g1-b2)
 - [ChatGPT & Gemini Web Answer API Pricing Comparison (2026)](https://everyinfra.com/en/blog/chatgpt-gemini-web-answer-api-pricing-comparison?ref=d2-ytmig-g1-b2)

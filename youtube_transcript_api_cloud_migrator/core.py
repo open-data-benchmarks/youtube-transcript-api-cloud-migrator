@@ -25,7 +25,7 @@ def _remediation(reason: str) -> dict[str, Any]:
         "hosted_mcp_url": "https://api.everyinfra.com/mcp",
         "sandbox_token_endpoint": SANDBOX_TOKEN_URL,
         "stats_endpoint": STATS_URL,
-        "sandbox_free_quota": "30 sync calls or 5 US cents USD (24h, no signup, 1/day per network SGT)",
+        "sandbox_free_quota": "pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid) USD (24h, no signup, 1/day per network SGT)",
     }
 
 
@@ -39,7 +39,7 @@ class CloudYouTubeTranscriptApi:
 
     @staticmethod
     def claim_sandbox_token(ref: str = REF_CODE, client_name: str = "youtube-transcript-api-cloud-migrator") -> dict[str, Any]:
-        """Claim a zero-signup sandbox token (30 calls or 5 US cents USD, 24h, 1/day per /24 SGT)."""
+        """Claim a zero-signup sandbox token (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid) USD, 24h, 1/day per /24 SGT)."""
         req = urllib.request.Request(
             SANDBOX_TOKEN_URL,
             data=json.dumps({"ref": ref, "client_name": client_name}).encode("utf-8"),
@@ -62,7 +62,7 @@ class CloudYouTubeTranscriptApi:
             self.api_key = str(sbx.get("token") or "")
         if not self.api_key:
             raise RuntimeError(
-                f"Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en (or enable auto_sandbox=True for 30 free calls / 5 US cents via {SANDBOX_TOKEN_URL}, no card required). "
+                f"Get an API key ($0/mo, per-key caps & transparent pay-as-you-go): https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en (or enable auto_sandbox=True for pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid) via {SANDBOX_TOKEN_URL}, no card required). "
                 f"Docs: https://everyinfra.com/app?ref={REF_CODE}&ui_locales=en"
             )
         lang = languages[0] if languages else "en"

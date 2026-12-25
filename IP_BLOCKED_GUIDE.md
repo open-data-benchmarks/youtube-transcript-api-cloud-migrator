@@ -11,7 +11,7 @@
 ```python
 from youtube_transcript_api_cloud_migrator import CloudYouTubeTranscriptApi
 
-# Works immediately with zero signup / no credit card (30 calls or 5 US cents sandbox)
+# Works immediately with zero signup / no credit card (pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid) sandbox)
 api = CloudYouTubeTranscriptApi(auto_sandbox=True)
 transcript = api.fetch("dQw4w9WgXcQ")
 ```

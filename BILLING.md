@@ -4,7 +4,7 @@
 
 | Capability | Endpoint | Live Price (USD) | Free Sandbox Eligible? |
 |---|---|---|---|
-| YouTube captions & short-video transcripts | `POST /api/v1/social` (`youtube.transcript`) | **`$0.56 / 1K calls`** (`$0.00056/call`) | Yes (`<= $0.006/call` cap: 30 calls or `5 US cents`, 24h) |
+| YouTube captions & short-video transcripts | `POST /api/v1/social` (`youtube.transcript`) | **`$0.56 / 1K calls`** (`$0.00056/call`) | Yes (`<= $0.006/call` cap: pay-as-you-go USD (no monthly subscription, from $10 at /en/prepaid), 24h) |
 | Long-video no-caption ASR fallback | `youtube.transcript` (ASR path) | **`$2.50 / 1,000 min`** | Funded pay-as-you-go key |
 | Failed / `404` / timeout requests | All endpoints | **`$0.00`** (never billed) | N/A |
 
