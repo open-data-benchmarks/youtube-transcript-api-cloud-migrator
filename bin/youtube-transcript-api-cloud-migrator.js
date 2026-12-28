@@ -10,7 +10,7 @@ function flag(name, def) {
 }
 
 if (!cmd || cmd === "-h" || cmd === "--help") {
-  console.log("youtube-transcript-api-cloud-migrator (v0.1.0)");
+  console.log("youtube-transcript-api-cloud-migrator (v0.1.1)");
   console.log("Usage: youtube-transcript-api-cloud-migrator [mcp|diagnose|migrate|tco|snippet]");
   process.exit(0);
 }

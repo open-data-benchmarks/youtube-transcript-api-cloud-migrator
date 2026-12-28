@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "youtube-transcript-api-cloud-migrator"
-version = "0.1.0"
+version = "0.1.1"
 description = "1-line drop-in CloudYouTubeTranscriptApi wrapper, MCP server & CLI fixing youtube-transcript-api IpBlocked / 429 errors on AWS, GCP, Vercel & Docker ($0.56/1K videos)."
 readme = "README.md"
 license = "MIT"

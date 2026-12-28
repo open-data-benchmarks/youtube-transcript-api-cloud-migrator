@@ -5,7 +5,7 @@ from .core import (
     compare_cloud_proxy_tco,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "CloudYouTubeTranscriptApi",
     "diagnose_youtube_block",

@@ -21,7 +21,7 @@ def serve_stdio() -> None:
         req = json.loads(line)
         rid, method = req.get("id"), req.get("method")
         if method == "initialize":
-            resp = {"jsonrpc": "2.0", "id": rid, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}}, "serverInfo": {"name": "youtube-transcript-api-cloud-migrator", "version": "0.1.0"}}}
+            resp = {"jsonrpc": "2.0", "id": rid, "result": {"protocolVersion": "2024-11-05", "capabilities": {"tools": {}}, "serverInfo": {"name": "youtube-transcript-api-cloud-migrator", "version": "0.1.1"}}}
         elif method == "tools/list":
             resp = {"jsonrpc": "2.0", "id": rid, "result": {"tools": TOOLS}}
         elif method == "tools/call":

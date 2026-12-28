@@ -78,7 +78,7 @@ export function startMcpServer() {
     try { req = JSON.parse(trimmed); } catch { return; }
     const id = req.id;
     if (req.method === "initialize") {
-      process.stdout.write(JSON.stringify({ jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "youtube-transcript-api-cloud-migrator", version: "0.1.0" } } }) + "\n");
+      process.stdout.write(JSON.stringify({ jsonrpc: "2.0", id, result: { protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "youtube-transcript-api-cloud-migrator", version: "0.1.1" } } }) + "\n");
     } else if (req.method === "tools/list") {
       process.stdout.write(JSON.stringify({ jsonrpc: "2.0", id, result: { tools: TOOLS } }) + "\n");
     } else if (req.method === "tools/call") {

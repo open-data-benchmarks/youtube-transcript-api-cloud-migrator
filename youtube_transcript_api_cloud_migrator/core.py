@@ -43,7 +43,7 @@ class CloudYouTubeTranscriptApi:
         req = urllib.request.Request(
             SANDBOX_TOKEN_URL,
             data=json.dumps({"ref": ref, "client_name": client_name}).encode("utf-8"),
-            headers={"Content-Type": "application/json", "User-Agent": f"{client_name}/0.1.0"},
+            headers={"Content-Type": "application/json", "User-Agent": f"{client_name}/0.1.1"},
             method="POST",
         )
         with urllib.request.urlopen(req, timeout=20) as resp:
