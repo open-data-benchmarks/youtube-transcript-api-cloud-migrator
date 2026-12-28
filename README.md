@@ -3,7 +3,7 @@
 [![PyPI](https://img.shields.io/pypi/v/youtube-transcript-api-cloud-migrator)](https://pypi.org/project/youtube-transcript-api-cloud-migrator/) [![CI](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/youtube-transcript-api-cloud-migrator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 <!-- d2-top15-funnel-v2 -->
-**Pain → Fix:** `youtube-transcript-api IpBlocked / RequestBlocked / AWS-GCP 429` → **1-line Python drop-in or direct structured transcript JSON (`$0.56/1K`, `176` platforms / `1,820` capabilities + `17` AI search tools)**.
+**Pain → Fix:** `youtube-transcript-api IpBlocked / RequestBlocked / AWS-GCP 429` → **1-line Python drop-in or direct structured transcript JSON (`$0.56/1K`, `176` platforms / `1,826` capabilities + `17` AI search tools)**.
 
 ```bash
 uvx youtube-transcript-api-cloud-migrator diagnose --error IpBlocked
@@ -114,7 +114,7 @@ See [SECURITY.md](./SECURITY.md). Get a pay-as-you-go USD API key (`$0` monthly 
 <!-- d2-g1-benchmarks-2026-12-23:start -->
 ## Live Production Benchmarks & Guides (2026)
 
-Verified against EveryInfra's live catalog (**176 platforms / 1,820 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/youtube-api?ref=d2-ytmig-yt-1227)):
+Verified against EveryInfra's live catalog (**176 platforms / 1,826 data capabilities · 17 AI search tools**, pay-as-you-go USD from `$0.56/1K`, `$0/mo` subscription — [open `/app`](https://everyinfra.com/en/youtube-api?ref=d2-ytmig-yt-1227)):
 
 - [Playwright Stealth & Cloudflare 403 Bypass API Benchmark (2026)](https://everyinfra.com/en/blog/playwright-stealth-cloudflare-403-bypass-api?ref=d2-ytmig-g1-b2)
 - [ChatGPT & Gemini Web Answer API Pricing Comparison (2026)](https://everyinfra.com/en/blog/chatgpt-gemini-web-answer-api-pricing-comparison?ref=d2-ytmig-g1-b2)
